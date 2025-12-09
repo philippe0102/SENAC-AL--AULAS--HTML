@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafio</title>
+</head>
+<body>
+    <header>
+    <!-- HEADER: Cabeçalho do site -->
+    <h1>BEM-VINDO AO MEI SITE SIMPLES</h1>
+    <!-- NAV: menu de navegação -->
+    <nav>
+        <ul>
+            <li> <a href="#inicio">inicio</a></li>
+            <li> <a href="#lista">lista</a></li>
+            <li> <a href="#tabela">tabela</a></li>
+            <li> <a href="#contato">contato</a></li>
+            <li> <a href="https://www.sp.senac.br/" target="_black" rel="noopener noreferrer" >link externo </a></li>
+                   <!-- ãncora externa -->
+         </ul>
+     </nav>
+  </header>
+  <!-- main: conteudo principal da pagina -->
+   <main id="inicio">
+<!-- section: bloco de conteudo -->
+<section aria-labelledby="sobre">
+    <h2 id="sobre">sobre este site</h2>
+    <p>
+        este é um exemplo <strong>somente com  HTML</strong> contendo as tags solicitadas: titulo, parãgrafos,
+        imagem, navegação, listas, ãncoras, formularios, selects, radio, checkbox, botões, main, section, tabela,
+        header e footer.
+    </p>  <!-- parãgrafo -->
+
+    <figure>
+        <img src="data:image/png;base64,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" 
+        alt="imagem ilustrativa gerada aleatoriamente" width="800" height="300" />
+<figcaption>imagem ilustrativa (via piscum.photos)</figcaption>
+    </figure>
+</section>
+
+<!-- section: listas -->
+
+<section id="lista"aria-labelledby = "listas">
+    <h2 id="listas">Exemplos de listas</h2>
+    
+    <h3>Lista não ordenada (ul)</h3>
+    <u>
+        <li>Item A</li>
+        <li>Item B</li>
+        <li>Item C</li>
+    </u>   <!-- Lista não ordenada -->
+
+    <h3>Lista ordenada (ol)</h3>
+    <ol>
+    <li>Passo 1</li>
+    <li>Passo 2</li>
+    <li>Passo 3</li>
+    </ol>   <!-- Lista ordenada -->
+
+</section>
+
+<!-- SECTION: Tabela -->
+ <section id="Tabela" aria-labelledby="Dados">
+    <h2 id="Dados">Tabela de Exemplos</h2>
+    <table border="1" cellpadding="8" cellspacing="0">
+        <caption>usuarios cadastrados</caption>
+        <thead>
+            <tr>
+                <th>Nome</th>
+                <th>Email</th>
+                <th>Perfil</th>
+            </tr>
+        </thead>
+    <tbody>
+        <tr>
+            <td>Philippe</td>
+            <td>ana@example.com</td>
+            <td>Admin</td>
+        </tr>
+
+           <tr>
+            <td>Bruno</td>
+            <td>ana@example.com</td>
+            <td>Admin</td>
+        </tr>
+
+         </tr>
+
+           <tr>
+            <td>Carla</td>
+            <td>ana@example.com</td>
+            <td>Admin</td>
+        </tr>
+       
+    </tbody>
+</table>  <!--table-->
+ </section>
+
+ <!-- SECTION: formulario -->
+  <section id="contato" aria-labelledby="formititulo">
+    <h2 id="formulario">Formulario de contato</h2>
+    <!-- FORM: exemplo simples, apenas html -->
+     <form action="#" method="get">
+        <!-- CAMPO DE TEXTO -->
+          <p>
+            <label for="name">Nome:</label>
+            <input type="text" id="nome" nome ="nome" placeholder="Seu nome " required />
+          </p>
+          <!-- campo de email -->
+          <p>
+            <label for="name">Nome:</label>
+            <input type="email" id="email" nome ="email" placeholder="voce@gmail.com  " required />
+          </p>
+
+          <p>
+            <label for="assunto">Assunto</label>
+            <select name="Assunto" id="Assunto" required>
+                <option value="" selected disabled>selecione...</option>
+                <option value="duvida">Dúvida</option>
+                 <option value="sugestão">Sugestão</option>
+                  <option value="elogio">Elogio</option>
+                 </select>
+          </p>
+          <!-- RADIO: prefencia de contato -->
+
+          <fieldset>
+            <legend>como prefere se contatado?</legend>
+            <label>
+            <input type="radio" name="contato" id="email" required /> Email
+            </label>
+             <input type="radio" name="contato" id="telefone" required /> Telefone 
+            </label>
+          </fieldset>
+
+          <!-- CHECKBOX: CONSENTIMENTOS -->
+            <fieldset>
+                <legend>prefêrencias</legend>
+                <label>
+                    <input type="checkbox" name="novidades" /> Quero receber novidades
+                </label>
+                <br>
+                 <label>
+                    <input type="checkbox" name="termos" /> Li e aceito os termos
+                </label>
+
+            </fieldset>
+<!-- BUTTONS: enviar e limpar -->
+ <p>
+    <button type="submit">enviar</button>
+    <button type="reset">limpar</button>
+ </p>
+
+ <!-- Ãncora par voltar ao topo -->
+  <p><a href="#inicio">voltar ao inicio</a></p>
+    <main>
+        <!-- footer: rodapé do site-->
+         <footer>
+            <p>&copy; 2025 meu site simples. todos os direitos reservados</p>
+         </footer>
+    </main>
+
+     </form>
+  </section>
+</body>
+</html>
